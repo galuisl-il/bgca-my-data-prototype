@@ -1,0 +1,16 @@
+<h1>My Data</h1>
+<table>
+  <thead>
+    <th>Organization Global Id</th>
+    <th>Name</th>
+  </thead>
+    <tbody>
+      @for(org of orgs; track org.orgGlobalId){
+      <tr>
+        <td>{{org.orgGlobalId}}</td>
+        <td>{{org.orgName}}</td>
+      </tr>
+      }
+    </tbody>
+</table>
+<router-outlet />
